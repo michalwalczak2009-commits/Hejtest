@@ -3,3 +3,4 @@ def helloworld(x):
 
 helloworld("print")
 print("hej")
+print("hej2")
